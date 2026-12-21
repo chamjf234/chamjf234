@@ -19,7 +19,7 @@ I care most about measuring whether a model really works: leakage-safe evaluatio
 - **Appointment system and WhatsApp agent for an integrative medicine clinic:** both in production. The LLM agent answers questions, checks availability and books through tool use (Next.js, Postgres, Claude API). Private because it handles health data.
 - **Personal assistant on Telegram:** tool-using agent deployed on Oracle Cloud (Python, PydanticAI).
 
-Happy to walk through them in a conversation. Part of my code is written with AI assistance (Claude Code).
+Happy to walk through them in a conversation.
 
 ## Contact
 
@@ -43,6 +43,6 @@ Machine learning aplicado, sistemas con LLM y teledetección. Doble titulación 
 - **Agenda y agente de WhatsApp para una clínica de medicina integrativa:** ambos en producción. El agente con LLM responde dudas, consulta disponibilidad y agenda mediante tool use (Next.js, Postgres, Claude API). El código es privado porque maneja datos de salud.
 - **Asistente personal en Telegram:** agente con herramientas desplegado en Oracle Cloud (Python, PydanticAI).
 
-Puedo explicarlos en detalle en una conversación. Parte de mi código lo escribo con asistencia de IA (Claude Code).
+Puedo explicarlos en detalle en una conversación.
 
 </details>
